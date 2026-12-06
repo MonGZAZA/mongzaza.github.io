@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light dark"><meta name="description" content="Non-destructive image-based rice paddy moisture estimation validated against oven-drying standards, published at IEEE ISAI-NLP 2025."><title>Developing Prediction Model for Estimating Moisture of Rice Paddy using Correlation Between Color Values of Rice Paddy and Moisture Content | Kirati Pothidang</title><style>@view-transition{navigation:auto}html{background:#fcfcfa}html[data-theme="dark"]{background:#000;color-scheme:dark}html[data-theme="dark"] body,html[data-theme="dark"] .site-header{background:#000;color:#e6edf3}</style><script>try { var theme = localStorage.getItem("cv-theme"); document.documentElement.dataset.theme = theme === "dark" || theme === "light" ? theme : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } catch {}</script><script>
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const root = document.documentElement;
+    root.setAttribute('data-body-reveal-startup', '');
+    setTimeout(() => root.removeAttribute('data-body-reveal-startup'), 1800);
+  }
+</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">  <script type="module" crossorigin src="/assets/index-C7FPUXHw.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Bb-AxyPp.css">
+<meta property="og:title" content="Developing Prediction Model for Estimating Moisture of Rice Paddy using Correlation Between Color Values of Rice Paddy and Moisture Content"><meta property="og:description" content="Non-destructive image-based rice paddy moisture estimation validated against oven-drying standards, published at IEEE ISAI-NLP 2025."></head>
+<body><div class="scroll-progress" aria-hidden="true"></div><a class="skip-link" href="#main">Skip to content</a><header class="site-header">
+  <div class="container header-inner">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-link" href="/"><span>Home</span></a>
+      <a class="nav-link" href="/work/" aria-current="location"><span>Work</span></a>
+      <a class="nav-link" href="/journey/"><span>Journey</span></a>
+      <a class="nav-link" href="/awards/"><span>Awards</span></a>
+      <a class="nav-link" href="/media/kirati-pothidang-cv.pdf" target="_blank" rel="noopener" aria-label="Open CV (PDF)"><span>CV</span></a>
+    </nav>
+    <div class="header-controls">
+      <a class="icon-control" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pkirati711%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Compose in Gmail" title="Compose in Gmail">
+        <span class="gmail-mark" aria-hidden="true"></span>
+      </a>
+      <a class="icon-control" href="https://www.linkedin.com/in/kirati-pothidang" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.2 8.5H3V21h3.2V8.5ZM4.6 3a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM21 13.2c0-3.2-1.7-5-4.1-5a4.1 4.1 0 0 0-3.5 1.8V8.5h-3.1V21h3.2v-6.9c0-1.7.8-2.7 2.2-2.7 1.3 0 2.1 1 2.1 2.7V21H21v-7.8Z"/></svg>
+      </a>
+      <a class="icon-control" href="https://github.com/MonGZAZA" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.7c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.4-2.6-.3-5.3-1.3-5.3-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3 0 0 .9-.3 3.1 1.1a10.6 10.6 0 0 1 5.6 0c2.1-1.4 3.1-1.1 3.1-1.1.6 1.5.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.2-2.7 5.2-5.3 5.5.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z"/></svg>
+      </a>
+      <button class="icon-control language-control" type="button" data-language aria-label="เปลี่ยนเป็นภาษาไทย">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></svg><span data-language-code aria-hidden="true">TH</span>
+      </button>
+      <button class="icon-control" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false">
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M21 13a9 9 0 0 1-10-10 9 9 0 1 0 10 10Z"/></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</header><main id="main">
+    <article class="container case-study rice-study">
+      <a class="rice-back" href="/work/" data-scroll-waveform>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-waveform-actions><path d="M13 8H3m4-4L3 8l4 4"/></svg>
+        <span data-waveform-text>All projects</span>
+      </a>
+      <header class="rice-heading">
+        <div data-intro-reveal>
+          <h1>Estimating Rice Paddy Moisture from Color</h1>
+          <div class="rice-citation" data-waveform-rule data-reveal-speed="fast">
+            <div class="rice-byline">
+              <cite lang="en" data-reveal-subtitle="follow-up">Developing Prediction Model for Estimating Moisture of Rice Paddy using Correlation Between Color Values of Rice Paddy and Moisture Content</cite>
+              <p class="rice-authors" data-reveal-subtitle="follow-up">Kirati Pothidang, Ritchanon Bunseng, Waiyawat Suansawan</p>
+              <p class="rice-author-role" data-reveal-subtitle="follow-up">First author and conference presenter</p>
+            </div>
+            <div class="rice-publication">
+              <p class="rice-venue" data-reveal-subtitle="follow-up">iSAI-NLP · 12–14 November 2025</p>
+              <p class="rice-conference-name" lang="en" data-reveal-subtitle="follow-up">20th International Joint Symposium on Artificial Intelligence and Natural Language Processing</p>
+            </div>
+            <div class="rice-source-links" data-waveform-actions>
+              <a class="rice-ieee-link" href="https://ieeexplore.ieee.org/document/11320486" target="_blank" rel="noreferrer" aria-label="IEEE Xplore" title="IEEE Xplore">
+                <span class="rice-ieee-mark" aria-hidden="true"></span>
+              </a>
+              <a href="https://github.com/MonGZAZA/Rice-Moisture-Predict-via-Color" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.7c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.4-2.6-.3-5.3-1.3-5.3-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3 0 0 .9-.3 3.1 1.1a10.6 10.6 0 0 1 5.6 0c2.1-1.4 3.1-1.1 3.1-1.1.6 1.5.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.2-2.7 5.2-5.3 5.5.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="rice-hero-media rice-image-group" data-image-reveal-group>
+          <div class="rice-sample-pair">
+            <figure>
+              <div class="rice-image"><div class="portrait-plane image-reveal-frame"><img src="/media/rice-sample-293.webp" alt="Rice paddy sample" width="438" height="368" decoding="async"></div></div>
+              <figcaption data-scroll-waveform><div data-waveform-text><strong>29.3%</strong> <span>measured moisture</span></div></figcaption>
+            </figure><figure>
+              <div class="rice-image"><div class="portrait-plane image-reveal-frame"><img src="/media/rice-sample-096.webp" alt="Rice paddy sample" width="435" height="365" decoding="async"></div></div>
+              <figcaption data-scroll-waveform><div data-waveform-text><strong>9.6%</strong> <span>measured moisture</span></div></figcaption>
+            </figure>
+          </div>
+          <figure class="rice-hero-app">
+            <div class="rice-image"><div class="portrait-plane rice-phone"><div class="image-reveal-frame">
+    <img src="/media/moisturemate-result.webp" alt="MoistureMate result screen with a rice photo and moisture gauge" width="592" height="1280" loading="eager" decoding="async">
+  </div></div></div>
+            <figcaption data-scroll-waveform><span data-waveform-text>MoistureMate</span></figcaption>
+          </figure>
+        </div>
+      </header>
+      <section class="rice-section" aria-labelledby="rice-method">
+        <div data-scroll-waveform><h2 id="rice-method">What I did</h2></div>
+        <div class="rice-method" data-scroll-waveform>
+          <p data-reveal-subtitle="follow-up">I used color from rice paddy photos to estimate moisture and compared the estimates with oven-drying measurements.</p>
+          <ol>
+            <li data-waveform-text data-reveal-subtitle="follow-up">Photographed 296 rice paddy samples under controlled lighting and camera settings.</li>
+            <li data-waveform-text data-reveal-subtitle="follow-up">Selected 38 color features for a multiple linear regression model.</li>
+            <li data-waveform-text data-reveal-subtitle="follow-up">Trained on 85% of the samples and tested on the remaining 15%.</li>
+          </ol>
+        </div>
+      </section>
+      <section class="rice-section" aria-labelledby="rice-results">
+        <div data-scroll-waveform><h2 id="rice-results">Held-out test results</h2></div>
+        <div class="rice-findings">
+          <figure>
+            <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-predicted-vs-actual.webp" width="928" height="590" loading="lazy" decoding="async" alt="Scatter plot of measured and predicted rice paddy moisture"></div></div>
+            <figcaption data-scroll-waveform><span data-waveform-text data-reveal-subtitle="follow-up">Measured vs. predicted moisture</span></figcaption>
+          </figure>
+          <div class="rice-results-summary">
+            <dl class="rice-results"><div data-scroll-waveform><dt data-waveform-text>Model fit (R²)</dt><dd data-waveform-text>0.840</dd></div><div data-scroll-waveform><dt data-waveform-text>Root mean squared error</dt><dd data-waveform-text>2.270</dd></div><div data-scroll-waveform><dt data-waveform-text>Mean absolute error</dt><dd data-waveform-text>1.703</dd></div><div data-scroll-waveform><dt data-waveform-text>Mean absolute percentage error</dt><dd data-waveform-text>9.75%</dd></div></dl>
+            <div data-scroll-waveform><p class="rice-result-note" data-reveal-subtitle="follow-up">These results describe the paper’s regression model under controlled image-capture conditions. They do not establish the accuracy of the mobile app. The paper notes multicollinearity and the need for broader environmental validation.</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="rice-section rice-adaptation" aria-labelledby="rice-adaptation">
+        <div class="rice-app-heading" data-scroll-waveform>
+          <h2 id="rice-adaptation">MoistureMate</h2>
+          <ul class="rice-app-stack" aria-label="Tools used in MoistureMate" data-waveform-actions>
+            <li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/flutter.svg" alt="" width="14" height="14"></span><span>Flutter</span></span></li><li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/dart.svg" alt="" width="14" height="14"></span><span>Dart</span></span></li><li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/xcode.svg" alt="" width="14" height="14"></span><span>Xcode</span></span></li><li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/swift.svg" alt="" width="14" height="14"></span><span>Swift</span></span></li>
+          </ul>
+        </div>
+        <div class="rice-app">
+          <div class="rice-app-copy" data-scroll-waveform data-reveal-speed="fast">
+            <p data-reveal-subtitle="follow-up">Our single-channel DeepLabV3 model runs on the phone and finds the rice in the frame. MoistureMate estimates moisture from the color of those pixels.</p>
+            <figure class="rice-segmentation" data-image-reveal-group>
+              <div class="rice-segmentation-example">
+                <div class="rice-image"><div class="portrait-plane image-reveal-frame"><img src="/media/rice-events/segmentation-input.webp" width="234" height="233" alt="Rice grains and background in a phone photo" decoding="async"></div></div>
+                <span data-waveform-text data-reveal-subtitle="follow-up">Input photo</span>
+              </div>
+              <span class="rice-segmentation-arrow" aria-hidden="true" data-waveform-actions>→</span>
+              <div class="rice-segmentation-example">
+                <div class="rice-image"><div class="portrait-plane image-reveal-frame"><img src="/media/rice-events/segmentation-mask.webp" width="234" height="233" alt="Black-and-white mask isolating the rice" decoding="async"></div></div>
+                <span data-waveform-text data-reveal-subtitle="follow-up">Rice mask</span>
+              </div>
+            </figure>
+            <p class="rice-app-collection" data-reveal-subtitle="follow-up">For segmentation, we collected 74 photos and 17 videos and extracted 703 frames. The images have no pixel-level labels.</p>
+            <p class="rice-app-features" data-reveal-subtitle="follow-up">The Flutter app shows the moisture estimate and an indicative price, and keeps photo readings in an offline history.</p>
+            <div class="rice-source-links rice-app-source" data-waveform-actions>
+              <a href="https://github.com/MonGZAZA/finding-rice-moisture-with-picture-a-moblie-phone-adaptation-" target="_blank" rel="noreferrer" aria-label="MoistureMate source code on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.7c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.4-2.6-.3-5.3-1.3-5.3-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3 0 0 .9-.3 3.1 1.1a10.6 10.6 0 0 1 5.6 0c2.1-1.4 3.1-1.1 3.1-1.1.6 1.5.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.2-2.7 5.2-5.3 5.5.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z"/></svg></a>
+            </div>
+          </div>
+          <div class="rice-app-screens rice-image-group">
+              <figure class="case-figure">
+                <div class="rice-image"><div class="portrait-plane rice-phone"><div class="image-reveal-frame">
+    <img src="/media/moisturemate-home.webp" alt="MoistureMate home screen with measurement controls and history" width="592" height="1280" loading="lazy" decoding="async">
+  </div></div></div>
+                <figcaption data-scroll-waveform><span data-waveform-text>Home and history</span></figcaption>
+              </figure><figure class="case-figure">
+                <div class="rice-image"><div class="portrait-plane rice-phone"><div class="image-reveal-frame">
+    <img src="/media/moisturemate-result.webp" alt="MoistureMate result screen with a rice photo and moisture gauge" width="592" height="1280" loading="lazy" decoding="async">
+  </div></div></div>
+                <figcaption data-scroll-waveform><span data-waveform-text>Moisture reading</span></figcaption>
+              </figure>
+          </div>
+        </div>
+      </section>
+      <section class="rice-section" aria-labelledby="rice-materials" data-rice-events data-project-recognition>
+        <div data-scroll-waveform><h2 id="rice-materials">Presentations and Recognition</h2></div>
+        <div id="rice-events">
+          <div class="rice-events-layout">
+            <ol class="rice-event-list">
+    <li class="rice-event" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/nstda.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2024-09-26" data-waveform-text data-reveal-subtitle="follow-up">26 Sep 2024</time>
+          <a class="rice-certificate" href="/media/rice-events/ysc-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="nstda" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-nstda-title rice-events-nstda-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-nstda-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-nstda-title" data-reveal-subtitle="follow-up">27th Young Scientist Competition (YSC 2025)</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Passed proposal review</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/bgu-pcshs.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-01-26" data-waveform-text data-reveal-subtitle="follow-up">26 Jan 2025</time>
+          <a class="rice-certificate" href="/media/rice-events/bgu-pcshs-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="bgu-pcshs" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-bgu-pcshs-title rice-events-bgu-pcshs-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-bgu-pcshs-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-bgu-pcshs-title" data-reveal-subtitle="follow-up">The 14th BGU–PCSHS Phetchaburi Projects Fair</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">First runner-up</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/nsru.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-08-08" data-waveform-text data-reveal-subtitle="follow-up">8 Aug 2025</time>
+          <a class="rice-certificate" href="/media/rice-events/nsru-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="nsru" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-nsru-title rice-events-nsru-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-nsru-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-nsru-title" data-reveal-subtitle="follow-up">AI Innovation Project Competition</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Honorable mention (gold medal level)</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/silpakorn.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-08-27" data-waveform-text data-reveal-subtitle="follow-up">27 Aug 2025</time>
+          <a class="rice-certificate" href="/media/rice-events/silpakorn-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="silpakorn" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-silpakorn-title rice-events-silpakorn-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-silpakorn-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-silpakorn-title" data-reveal-subtitle="follow-up">Silpakorn University Science Week</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Third place</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event rice-event-highlight" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/pcshs-phetchaburi-emblem.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-10-01" data-waveform-text data-reveal-subtitle="follow-up">1 Oct 2025</time>
+          <a class="rice-certificate" href="/media/rice-events/pcshs-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="pcshs" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-pcshs-title rice-events-pcshs-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-pcshs-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-pcshs-title" data-reveal-subtitle="follow-up">The 5th PCSHS Science Symposium</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Gold medal and second runner-up</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event rice-event-highlight" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/wyiia.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-10-07" data-waveform-text data-reveal-subtitle="follow-up">7–10 Oct 2025</time>
+          <a class="rice-certificate" href="/media/rice-events/wyiia-certificate.jpg" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="wyiia" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-wyiia-title rice-events-wyiia-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-wyiia-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-wyiia-title" data-reveal-subtitle="follow-up">World Youth Invention &amp; Innovation Award 2025</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Gold medal</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/isai-nlp-logo.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-11-12" data-waveform-text data-reveal-subtitle="follow-up">12–14 Nov 2025</time>
+          <a class="rice-certificate" href="/media/rice-events/isai-nlp-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="ieee" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-ieee-title rice-events-ieee-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-ieee-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-ieee-title" data-reveal-subtitle="follow-up">iSAI-NLP 2025</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Presented</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/tjs.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-12-16" data-waveform-text data-reveal-subtitle="follow-up">16–20 Dec 2025</time>
+          <a class="rice-certificate" href="/media/rice-events/tjs-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="tjs" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-tjs-title rice-events-tjs-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-tjs-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-tjs-title" data-reveal-subtitle="follow-up">Thailand–Japan Student Science Fair 2025</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Participated</p>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="rice-event rice-event-highlight" data-scroll-waveform>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/nrct-partners.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2026-01-09" data-waveform-text data-reveal-subtitle="follow-up">9 Jan 2026</time>
+          <a class="rice-certificate" href="/media/moisturemate-gold.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-event-gallery="nrct" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-nrct-title rice-events-nrct-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-nrct-certificate" class="rice-certificate-label">View event media</span>
+          </a>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-nrct-title" data-reveal-subtitle="follow-up">Thailand I-New Gen Award 2026</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Gold medal</p>
+          </div>
+        </div>
+      </div>
+    </li></ol>
+            <div class="rice-evidence" id="rice-event-gallery" aria-labelledby="rice-event-gallery-title">
+              <div class="rice-gallery-header">
+                <h3 id="rice-event-gallery-title" tabindex="-1" aria-live="polite">
+                  <span data-gallery-title="rice-gallery-all">Project photos</span>
+                  <span data-gallery-title="rice-gallery-nstda" hidden>27th Young Scientist Competition (YSC 2025)</span><span data-gallery-title="rice-gallery-bgu-pcshs" hidden>The 14th BGU–PCSHS Phetchaburi Projects Fair</span><span data-gallery-title="rice-gallery-nsru" hidden>AI Innovation Project Competition</span><span data-gallery-title="rice-gallery-silpakorn" hidden>Silpakorn University Science Week</span><span data-gallery-title="rice-gallery-pcshs" hidden>The 5th PCSHS Science Symposium</span><span data-gallery-title="rice-gallery-wyiia" hidden>World Youth Invention &amp; Innovation Award 2025</span><span data-gallery-title="rice-gallery-ieee" hidden>iSAI-NLP 2025</span><span data-gallery-title="rice-gallery-tjs" hidden>Thailand–Japan Student Science Fair 2025</span><span data-gallery-title="rice-gallery-nrct" hidden>Thailand I-New Gen Award 2026</span>
+                </h3>
+                <button type="button" data-event-gallery-reset hidden>Project photos</button>
+              </div>
+              <div id="rice-gallery-all" data-project-tabs>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-all-tab-0" role="tab" aria-label="MoistureMate · research presentation" aria-controls="rice-gallery-all-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/wyiia-presentation.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-1" role="tab" aria-label="Rice-moisture poster session" aria-controls="rice-gallery-all-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/rice-poster-session.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-2" role="tab" aria-label="MoistureMate · project poster" aria-controls="rice-gallery-all-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-poster.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-3" role="tab" aria-label="PCSHS Science Symposium awards ceremony" aria-controls="rice-gallery-all-item-3" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/rice-symposium-award.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-4" role="tab" aria-label="BGU–PCSHS Projects Fair awards" aria-controls="rice-gallery-all-item-4" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/bgu-award-photo.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-5" role="tab" aria-label="Silpakorn University Science Week awards" aria-controls="rice-gallery-all-item-5" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/silpakorn-award-photo.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-6" role="tab" aria-label="Camera and lightbox setup" aria-controls="rice-gallery-all-item-6" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/rice-lightbox.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-7" role="tab" aria-label="Sample photos for segmentation" aria-controls="rice-gallery-all-item-7" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/segmentation-sample-photos.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-all-item-0" role="tabpanel" aria-labelledby="rice-gallery-all-tab-0">
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/wyiia-presentation.webp" alt="MoistureMate research presentation at WYIIA 2025" width="1500" height="690" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>MoistureMate · research presentation</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-1" role="tabpanel" aria-labelledby="rice-gallery-all-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/rice-poster-session.webp" alt="Kirati beside the rice-moisture research poster" width="1200" height="802" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Rice-moisture poster session</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-2" role="tabpanel" aria-labelledby="rice-gallery-all-tab-2" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-poster.webp" alt="MoistureMate project poster showing rice image analysis and the mobile application" width="953" height="1500" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>MoistureMate · project poster</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-3" role="tabpanel" aria-labelledby="rice-gallery-all-tab-3" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/rice-symposium-award.webp" alt="Kirati receiving the second runner-up award on the PCSHS Science Symposium stage" width="1200" height="800" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>PCSHS Science Symposium awards ceremony</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-4" role="tabpanel" aria-labelledby="rice-gallery-all-tab-4" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/bgu-award-photo.webp" alt="Kirati and his teammate holding their BGU–PCSHS project fair certificates" width="1280" height="858" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>BGU–PCSHS Projects Fair awards</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-5" role="tabpanel" aria-labelledby="rice-gallery-all-tab-5" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/silpakorn-award-photo.webp" alt="The team holding green certificate folders at Silpakorn University Science Week" width="1280" height="853" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Silpakorn University Science Week awards</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-6" role="tabpanel" aria-labelledby="rice-gallery-all-tab-6" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/rice-lightbox.webp" alt="A camera on a tripod aimed into the lightbox used to photograph rice samples" width="666" height="500" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Camera and lightbox setup</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-7" role="tabpanel" aria-labelledby="rice-gallery-all-tab-7" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/segmentation-sample-photos.webp" alt="Eight rice paddy photos taken against different backgrounds" width="1360" height="765" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Sample photos for segmentation</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div>
+              <div id="rice-gallery-nstda" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden data-single-item>
+      <button type="button" id="rice-gallery-nstda-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-nstda-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/ysc-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-nstda-item-0" role="tabpanel" aria-labelledby="rice-gallery-nstda-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/ysc-certificate.webp" alt="27th Young Scientist Competition (YSC 2025)" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/ysc-certificate.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-bgu-pcshs" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-bgu-pcshs-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-bgu-pcshs-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/bgu-pcshs-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-bgu-pcshs-tab-1" role="tab" aria-label="BGU–PCSHS Projects Fair awards" aria-controls="rice-gallery-bgu-pcshs-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/bgu-award-photo.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-bgu-pcshs-item-0" role="tabpanel" aria-labelledby="rice-gallery-bgu-pcshs-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/bgu-pcshs-certificate.webp" alt="The 14th BGU–PCSHS Phetchaburi Projects Fair" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/bgu-pcshs-certificate.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div><div id="rice-gallery-bgu-pcshs-item-1" role="tabpanel" aria-labelledby="rice-gallery-bgu-pcshs-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/bgu-award-photo.webp" alt="Kirati and his teammate holding their BGU–PCSHS project fair certificates" width="1280" height="858" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>BGU–PCSHS Projects Fair awards</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-nsru" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden data-single-item>
+      <button type="button" id="rice-gallery-nsru-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-nsru-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/nsru-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-nsru-item-0" role="tabpanel" aria-labelledby="rice-gallery-nsru-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/nsru-certificate.webp" alt="AI Innovation Project Competition" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/nsru-certificate.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-silpakorn" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-silpakorn-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-silpakorn-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/silpakorn-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-silpakorn-tab-1" role="tab" aria-label="Silpakorn University Science Week awards" aria-controls="rice-gallery-silpakorn-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/silpakorn-award-photo.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-silpakorn-item-0" role="tabpanel" aria-labelledby="rice-gallery-silpakorn-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/silpakorn-certificate.webp" alt="Silpakorn University Science Week" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/silpakorn-certificate.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div><div id="rice-gallery-silpakorn-item-1" role="tabpanel" aria-labelledby="rice-gallery-silpakorn-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/silpakorn-award-photo.webp" alt="The team holding green certificate folders at Silpakorn University Science Week" width="1280" height="853" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Silpakorn University Science Week awards</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-pcshs" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-pcshs-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-pcshs-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/pcshs-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-pcshs-tab-1" role="tab" aria-label="PCSHS Science Symposium awards ceremony" aria-controls="rice-gallery-pcshs-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/rice-symposium-award.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-pcshs-item-0" role="tabpanel" aria-labelledby="rice-gallery-pcshs-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/pcshs-certificate.webp" alt="The 5th PCSHS Science Symposium" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/pcshs-certificate.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div><div id="rice-gallery-pcshs-item-1" role="tabpanel" aria-labelledby="rice-gallery-pcshs-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/rice-symposium-award.webp" alt="Kirati receiving the second runner-up award on the PCSHS Science Symposium stage" width="1200" height="800" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>PCSHS Science Symposium awards ceremony</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-wyiia" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-wyiia-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-wyiia-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/wyiia-certificate.jpg" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-wyiia-tab-1" role="tab" aria-label="MoistureMate · research presentation" aria-controls="rice-gallery-wyiia-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/wyiia-presentation.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-wyiia-tab-2" role="tab" aria-label="MoistureMate presentation · Data collection" aria-controls="rice-gallery-wyiia-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/wyiia-data-collection.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-wyiia-tab-3" role="tab" aria-label="MoistureMate presentation · App workflow" aria-controls="rice-gallery-wyiia-item-3" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/wyiia-app-workflow.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-wyiia-item-0" role="tabpanel" aria-labelledby="rice-gallery-wyiia-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/wyiia-certificate.jpg" alt="World Youth Invention &amp; Innovation Award 2025" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/wyiia-certificate.jpg" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div><div id="rice-gallery-wyiia-item-1" role="tabpanel" aria-labelledby="rice-gallery-wyiia-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/wyiia-presentation.webp" alt="MoistureMate research presentation at WYIIA 2025" width="1500" height="690" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>MoistureMate · research presentation</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-wyiia-item-2" role="tabpanel" aria-labelledby="rice-gallery-wyiia-tab-2" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/wyiia-data-collection.webp" alt="Slide showing the lightbox, reference moisture meter, and a photographed rice paddy sample" width="1360" height="765" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>MoistureMate presentation · Data collection</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-wyiia-item-3" role="tabpanel" aria-labelledby="rice-gallery-wyiia-tab-3" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/wyiia-app-workflow.webp" alt="Slide showing the app from image capture to moisture reading and saved history" width="1360" height="765" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>MoistureMate presentation · App workflow</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-ieee" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-ieee-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-ieee-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/isai-nlp-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-ieee-tab-1" role="tab" aria-label="From the paper · Separating green and brown pixels" aria-controls="rice-gallery-ieee-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/isai-nlp-rice-color-split.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-ieee-item-0" role="tabpanel" aria-labelledby="rice-gallery-ieee-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/isai-nlp-certificate.webp" alt="iSAI-NLP 2025" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/isai-nlp-certificate.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div><div id="rice-gallery-ieee-item-1" role="tabpanel" aria-labelledby="rice-gallery-ieee-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/isai-nlp-rice-color-split.webp" alt="Figure from the paper showing the green and brown portions of a rice paddy image" width="1361" height="678" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>From the paper · Separating green and brown pixels</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-tjs" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-tjs-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-tjs-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/tjs-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-tjs-tab-1" role="tab" aria-label="MoistureMate · project poster" aria-controls="rice-gallery-tjs-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-poster.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-tjs-tab-2" role="tab" aria-label="Thailand–Japan fair poster · Methodology" aria-controls="rice-gallery-tjs-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/tjs-poster-methodology.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-tjs-item-0" role="tabpanel" aria-labelledby="rice-gallery-tjs-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/tjs-certificate.webp" alt="Thailand–Japan Student Science Fair 2025" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/rice-events/tjs-certificate.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div><div id="rice-gallery-tjs-item-1" role="tabpanel" aria-labelledby="rice-gallery-tjs-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-poster.webp" alt="MoistureMate project poster showing rice image analysis and the mobile application" width="953" height="1500" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>MoistureMate · project poster</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-tjs-item-2" role="tabpanel" aria-labelledby="rice-gallery-tjs-tab-2" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/rice-events/tjs-poster-methodology.webp" alt="Close-up of the fair poster showing sample capture, segmentation, color analysis, and model development" width="1361" height="506" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Thailand–Japan fair poster · Methodology</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-nrct" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-nrct-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-nrct-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/moisturemate-gold.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-nrct-tab-1" role="tab" aria-label="MoistureMate brochure" aria-controls="rice-gallery-nrct-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/rice-events/previews/moisturemate-brochure-1.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-nrct-item-0" role="tabpanel" aria-labelledby="rice-gallery-nrct-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/rice-events/previews/moisturemate-gold.webp" alt="Thailand I-New Gen Award 2026" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption><a href="/media/moisturemate-gold.pdf" target="_blank" rel="noreferrer">Open original certificate</a></figcaption>
+        </figure>
+      </div><div id="rice-gallery-nrct-item-1" role="tabpanel" aria-labelledby="rice-gallery-nrct-tab-1" hidden>
+        <div class="rice-brochure-display" data-image-reveal-group>
+    <button class="rice-brochure-flip rice-image" type="button" aria-labelledby="rice-brochure-action">
+      <span class="portrait-plane">
+        <span class="rice-brochure-sheet">
+          
+            <span class="rice-brochure-face image-reveal-frame">
+              <img src="/media/rice-events/previews/moisturemate-brochure-1.webp" width="1600" height="1132" alt="MoistureMate brochure · Front and workflow" loading="lazy" decoding="async">
+            </span>
+            <span class="rice-brochure-face image-reveal-frame" aria-hidden="true">
+              <img src="/media/rice-events/previews/moisturemate-brochure-2.webp" width="1600" height="1132" alt="MoistureMate brochure · App screens and features" loading="lazy" decoding="async">
+            </span>
+        </span>
+      </span>
+      <span id="rice-brochure-action" class="rice-brochure-action">
+        <span>Show reverse side</span><span hidden>Show front side</span>
+      </span>
+    </button>
+  </div>
+      </div>
+    </div>
+  </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <nav class="rice-footer" data-scroll-waveform aria-label="Related pages">
+        <a href="/journey/#chapter-2"><span data-waveform-text>Related timeline entry</span> <span data-waveform-actions aria-hidden="true">→</span></a>
+      </nav>
+    </article></main><footer class="container footer" id="footer-root"><span>© 2026 Kirati Pothidang</span></footer></body></html>
