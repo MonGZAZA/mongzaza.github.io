@@ -1,12 +1,16 @@
 <!doctype html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light dark"><meta name="description" content="AI-assisted strabismus screening and interactive vision therapy mobile app with gaze estimation and a Firebase clinician portal."><title>VisionAlign | Kirati Pothidang</title><style>@view-transition{navigation:auto}html{background:#fcfcfa}html[data-theme="dark"]{background:#000;color-scheme:dark}html[data-theme="dark"] body,html[data-theme="dark"] .site-header{background:#000;color:#e6edf3}</style><script>try { var theme = localStorage.getItem("cv-theme"); document.documentElement.dataset.theme = theme === "dark" || theme === "light" ? theme : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } catch {}</script><script>
+  const root = document.documentElement;
+  root.setAttribute('data-media-startup', '');
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const root = document.documentElement;
     root.setAttribute('data-body-reveal-startup', '');
-    setTimeout(() => root.removeAttribute('data-body-reveal-startup'), 1800);
   }
-</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">  <script type="module" crossorigin src="/assets/index-C7FPUXHw.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Bb-AxyPp.css">
+  setTimeout(() => {
+    root.removeAttribute('data-media-startup');
+    root.removeAttribute('data-body-reveal-startup');
+  }, 1200);
+</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">  <script type="module" crossorigin src="/assets/index-DTzoDOye.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-oaSwB3Cl.css">
 <meta property="og:title" content="VisionAlign"><meta property="og:description" content="AI-assisted strabismus screening and interactive vision therapy mobile app with gaze estimation and a Firebase clinician portal."></head>
 <body><div class="scroll-progress" aria-hidden="true"></div><a class="skip-link" href="#main">Skip to content</a><header class="site-header">
   <div class="container header-inner">
@@ -42,11 +46,20 @@
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-waveform-actions><path d="M13 8H3m4-4L3 8l4 4"/></svg>
         <span data-waveform-text>All projects</span>
       </a>
-      <header class="vision-header" data-intro-reveal>
-        <h1>VisionAlign</h1>
-        <p data-reveal-subtitle="follow-up">Eye-tracking exercises on the phone, with a web portal for clinicians to review progress.</p>
-      </header>
-      <div class="vision-showcase rice-image-group" data-image-reveal-group>
+      <header class="rice-heading vision-heading">
+        <div class="vision-header" data-intro-reveal>
+          <h1>VisionAlign</h1>
+          <p data-reveal-subtitle="follow-up">Eye-tracking exercises on the phone, with a web portal for clinicians to review progress.</p>
+          <div class="rice-citation" data-waveform-rule>
+            <ul class="rice-app-stack" aria-label="Tools used to build VisionAlign" data-waveform-actions>
+              <li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/flutter.svg" alt="" width="14" height="14"></span><span>Flutter</span></span></li><li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/dart.svg" alt="" width="14" height="14"></span><span>Dart</span></span></li><li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/xcode.svg" alt="" width="14" height="14"></span><span>Xcode</span></span></li><li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/vitejs.svg" alt="" width="14" height="14"><img class="skill-tag-icon" src="/media/skills/react.svg" alt="" width="14" height="14"></span><span>Vite + React</span></span></li><li><span><span class="skill-tag-mark"><img class="skill-tag-icon" src="/media/skills/firebase.svg" alt="" width="14" height="14"></span><span>Firebase</span></span></li>
+            </ul>
+            <div class="rice-source-links" data-waveform-actions>
+              <a href="https://github.com/MonGZAZA/Strabismus-app-therapy-with-eye-tracking" target="_blank" rel="noreferrer" aria-label="VisionAlign on GitHub (private repository)" title="VisionAlign on GitHub (private repository)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.7c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.4-2.6-.3-5.3-1.3-5.3-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.5.1-3 0 0 .9-.3 3.1 1.1a10.6 10.6 0 0 1 5.6 0c2.1-1.4 3.1-1.1 3.1-1.1.6 1.5.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.2-2.7 5.2-5.3 5.5.4.4.8 1.1.8 2.2v3.1c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z"/></svg> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="vision-showcase rice-image-group" data-image-reveal-group>
         <figure class="vision-patient">
           <div class="rice-image"><div class="portrait-plane rice-phone"><div class="image-reveal-frame">
     <img src="/media/vision-study/patient-home.webp" alt="VisionAlign patient home screen with exercises, statistics, and calibration" width="312" height="681" loading="eager" decoding="async">
@@ -55,20 +68,21 @@
         </figure>
         <figure class="vision-clinician">
           <div class="rice-image"><div class="portrait-plane vision-dashboard image-reveal-frame">
-            <img src="/media/vision-study/clinician-dashboard.webp" width="1061" height="568" alt="VisionAlign clinician dashboard with session history, progress chart, and notes" decoding="async">
+            <img src="/media/vision-study/clinician-dashboard-full.webp" width="1024" height="949" alt="VisionAlign clinician dashboard with session history, progress chart, and notes" decoding="async">
           </div></div>
           <figcaption data-scroll-waveform><span data-waveform-text>Clinician portal · Demo data</span></figcaption>
         </figure>
-      </div>
+        </div>
+      </header>
       <section class="rice-section" aria-labelledby="vision-workflow">
         <div data-scroll-waveform><h2 id="vision-workflow">From a session to follow-up</h2></div>
         <div class="vision-workflow">
           <div>
             <div data-scroll-waveform><p data-reveal-subtitle="follow-up">I worked on a Flutter app that uses gaze estimation for strabismus screening and exercises, plus a Firebase portal where clinicians can review progress.</p></div>
             <dl class="vision-steps">
-              <div data-scroll-waveform><dt data-waveform-text>Calibrate</dt><dd data-waveform-text data-reveal-subtitle="follow-up">The app calibrates gaze tracking before a session.</dd></div><div data-scroll-waveform><dt data-waveform-text>Practice</dt><dd data-waveform-text data-reveal-subtitle="follow-up">Patients follow on-screen targets in exercises such as pencil push-ups and saccades.</dd></div><div data-scroll-waveform><dt data-waveform-text>Review</dt><dd data-waveform-text data-reveal-subtitle="follow-up">Patients see their progress in the app. Clinicians can review session history and send notes through the portal.</dd></div>
+              <div data-scroll-waveform><dt data-waveform-text>Calibrate</dt><dd data-waveform-text data-reveal-subtitle="follow-up">A nine-point EyeDID calibration maps gaze coordinates to the screen before an exercise.</dd></div><div data-scroll-waveform><dt data-waveform-text>Practice</dt><dd data-waveform-text data-reveal-subtitle="follow-up">Patients follow moving or jumping targets in pencil push-ups, smooth pursuit, and saccade drills. The app records gaze accuracy and keeps a local attempt history.</dd></div><div data-scroll-waveform><dt data-waveform-text>Review</dt><dd data-waveform-text data-reveal-subtitle="follow-up">Firestore syncs exercise history to the React portal. Clinicians can check daily goals and accuracy trends, review individual attempts, and send notes back to the app.</dd></div>
             </dl>
-            <div data-scroll-waveform><p class="vision-stack" data-reveal-subtitle="follow-up">Flutter · Computer vision · React · Firebase</p></div>
+            <div data-scroll-waveform><p class="rice-result-note" data-reveal-subtitle="follow-up">We also built a front-camera screening prototype based on the Hirschberg test. It was designed to explore screening with a phone camera.</p></div>
           </div>
           <figure class="vision-progress">
             <div class="rice-image"><div class="portrait-plane rice-phone"><div class="image-reveal-frame">
@@ -78,43 +92,68 @@
           </figure>
         </div>
       </section>
-      <section class="rice-section" aria-labelledby="vision-recognition" data-project-recognition>
-        <div data-scroll-waveform><h2 id="vision-recognition">Presentations and Recognition</h2></div>
-        <div class="vision-recognition">
-          <ol class="rice-event-list">
+      <section class="rice-section" aria-labelledby="vision-recognition" data-rice-events data-project-recognition>
+    <div data-scroll-waveform><h2 id="vision-recognition">Presentations and Recognition</h2></div>
+    <div class="rice-events-layout" id="rice-events">
+      <ol class="rice-event-list">
+    <li class="rice-event" data-scroll-waveform>
+      <span class="rice-event-mark rice-event-mark--cedt"><img class="rice-event-logo" src="/media/vision-study/cedt-summit-mark.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <div class="rice-event-copy">
+        <div class="rice-event-meta">
+          <time datetime="2025-05-11" data-reveal-speed="slow" data-waveform-text data-reveal-subtitle="follow-up">11 May 2025</time>
+          <button type="button" class="rice-certificate" data-waveform-actions data-event-gallery="cedt" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-cedt-title rice-events-cedt-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-cedt-certificate" class="rice-certificate-label">View event media</span>
+          </button>
+        </div>
+        <div class="rice-event-description" data-localized-group>
+          <div class="rice-event-summary">
+            <h3 id="rice-events-cedt-title" data-reveal-subtitle="follow-up">CEDT Innovation Summit 2025 Hackathon</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Consolation prize · Medical track</p>
+          </div>
+        </div>
+      </div>
+    </li>
     <li class="rice-event" data-scroll-waveform>
       <span class="rice-event-mark"><img class="rice-event-logo" src="/media/vision-study/change-mark.webp" width="44" height="44" alt="" loading="lazy"></span>
       <div class="rice-event-copy">
         <div class="rice-event-meta">
-          <time datetime="2025-08-15" data-waveform-text data-reveal-subtitle="follow-up">15 Aug 2025</time>
-          <a class="rice-certificate" href="/media/vision-study/change-certificate.jpeg" target="_blank" rel="noreferrer" data-waveform-actions data-certificate-preview="/media/vision-study/change-certificate.jpeg"
-            aria-labelledby="rice-vision-change-title rice-vision-change-certificate">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-3M7 8h10M7 11h3m0 6v4l2-1.5 2 1.5v-4"/><circle cx="12" cy="15" r="2.5"/></svg>
-            <span id="rice-vision-change-certificate" class="rice-certificate-label">View certificate</span>
-          </a>
+          <time datetime="2025-08-15" data-reveal-speed="slow" data-waveform-text data-reveal-subtitle="follow-up">15 Aug 2025</time>
+          <button type="button" class="rice-certificate" data-waveform-actions data-event-gallery="change" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-change-title rice-events-change-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-change-certificate" class="rice-certificate-label">View event media</span>
+          </button>
         </div>
         <div class="rice-event-description" data-localized-group>
           <div class="rice-event-summary">
-            <h3 id="rice-vision-change-title" data-reveal-subtitle="follow-up">CHANGE Innovation Awards 2025</h3>
-            <p class="rice-event-result" data-reveal-subtitle="follow-up">Silver medal (qualifying round)</p>
+            <h3 id="rice-events-change-title" data-reveal-subtitle="follow-up">CHANGE Innovation Awards 2025</h3>
+            <p class="rice-event-result" data-reveal-subtitle="follow-up">Silver medal (qualifying round) and CEIN Standard certification</p>
           </div>
         </div>
       </div>
     </li>
     <li class="rice-event rice-event-highlight" data-scroll-waveform>
-      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/vision-study/iid-mark.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/vision-study/iid-wordmark.webp" width="44" height="44" alt="" loading="lazy"></span>
       <div class="rice-event-copy">
         <div class="rice-event-meta">
-          <time datetime="2025-09-11" data-waveform-text data-reveal-subtitle="follow-up">11–14 Sep 2025</time>
-          <a class="rice-certificate" href="/media/vision-study/iid-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-certificate-preview="/media/vision-study/iid-certificate.webp"
-            aria-labelledby="rice-vision-iid-title rice-vision-iid-certificate">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-3M7 8h10M7 11h3m0 6v4l2-1.5 2 1.5v-4"/><circle cx="12" cy="15" r="2.5"/></svg>
-            <span id="rice-vision-iid-certificate" class="rice-certificate-label">View certificate</span>
-          </a>
+          <time datetime="2025-09-11" data-reveal-speed="slow" data-waveform-text data-reveal-subtitle="follow-up">11–14 Sep 2025</time>
+          <button type="button" class="rice-certificate" data-waveform-actions data-event-gallery="iid" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-iid-title rice-events-iid-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-iid-certificate" class="rice-certificate-label">View event media</span>
+          </button>
         </div>
         <div class="rice-event-description" data-localized-group>
           <div class="rice-event-summary">
-            <h3 id="rice-vision-iid-title" data-reveal-subtitle="follow-up">12th Indonesia Inventors Day</h3>
+            <h3 id="rice-events-iid-title" data-reveal-subtitle="follow-up">12th Indonesia Inventors Day</h3>
             <p class="rice-event-result" data-reveal-subtitle="follow-up">Gold medal</p>
           </div>
         </div>
@@ -124,16 +163,18 @@
       <span class="rice-event-mark"><img class="rice-event-logo" src="/media/vision-study/taiwan-mark.webp" width="44" height="44" alt="" loading="lazy"></span>
       <div class="rice-event-copy">
         <div class="rice-event-meta">
-          <time datetime="2025-10-18" data-waveform-text data-reveal-subtitle="follow-up">18 Oct 2025</time>
-          <a class="rice-certificate" href="/media/vision-study/taiwan-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-certificate-preview="/media/vision-study/taiwan-certificate.webp"
-            aria-labelledby="rice-vision-taiwan-title rice-vision-taiwan-certificate">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-3M7 8h10M7 11h3m0 6v4l2-1.5 2 1.5v-4"/><circle cx="12" cy="15" r="2.5"/></svg>
-            <span id="rice-vision-taiwan-certificate" class="rice-certificate-label">View certificate</span>
-          </a>
+          <time datetime="2025-10-18" data-reveal-speed="slow" data-waveform-text data-reveal-subtitle="follow-up">18 Oct 2025</time>
+          <button type="button" class="rice-certificate" data-waveform-actions data-event-gallery="taiwan" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-taiwan-title rice-events-taiwan-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-taiwan-certificate" class="rice-certificate-label">View event media</span>
+          </button>
         </div>
         <div class="rice-event-description" data-localized-group>
           <div class="rice-event-summary">
-            <h3 id="rice-vision-taiwan-title" data-reveal-subtitle="follow-up">Taiwan Innotech Expo 2025</h3>
+            <h3 id="rice-events-taiwan-title" data-reveal-subtitle="follow-up">Taiwan Innotech Expo 2025</h3>
             <p class="rice-event-result" data-reveal-subtitle="follow-up">Bronze medal</p>
           </div>
         </div>
@@ -143,64 +184,73 @@
       <span class="rice-event-mark"><img class="rice-event-logo" src="/media/vision-study/fine-mark.webp" width="44" height="44" alt="" loading="lazy"></span>
       <div class="rice-event-copy">
         <div class="rice-event-meta">
-          <time datetime="2025-11-12" data-waveform-text data-reveal-subtitle="follow-up">12 Nov 2025</time>
-          <a class="rice-certificate" href="/media/vision-study/fine-certificate.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-certificate-preview="/media/vision-study/fine-certificate.webp"
-            aria-labelledby="rice-vision-fine-title rice-vision-fine-certificate">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-3M7 8h10M7 11h3m0 6v4l2-1.5 2 1.5v-4"/><circle cx="12" cy="15" r="2.5"/></svg>
-            <span id="rice-vision-fine-certificate" class="rice-certificate-label">View certificate</span>
-          </a>
+          <time datetime="2025-11-12" data-reveal-speed="slow" data-waveform-text data-reveal-subtitle="follow-up">12 Nov 2025</time>
+          <button type="button" class="rice-certificate" data-waveform-actions data-event-gallery="fine" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-fine-title rice-events-fine-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-fine-certificate" class="rice-certificate-label">View event media</span>
+          </button>
         </div>
         <div class="rice-event-description" data-localized-group>
           <div class="rice-event-summary">
-            <h3 id="rice-vision-fine-title" data-reveal-subtitle="follow-up">Future Invention of Next Gen Entrepreneur (FINE 2025)</h3>
+            <h3 id="rice-events-fine-title" data-reveal-subtitle="follow-up">Future Invention of Next Gen Entrepreneur (FINE 2025)</h3>
             <p class="rice-event-result" data-reveal-subtitle="follow-up">First runner-up</p>
           </div>
         </div>
       </div>
     </li>
     <li class="rice-event rice-event-highlight" data-scroll-waveform>
-      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/nrct.webp" width="44" height="44" alt="" loading="lazy"></span>
+      <span class="rice-event-mark"><img class="rice-event-logo" src="/media/rice-events/nrct-partners.webp" width="44" height="44" alt="" loading="lazy"></span>
       <div class="rice-event-copy">
         <div class="rice-event-meta">
-          <time datetime="2026-01-09" data-waveform-text data-reveal-subtitle="follow-up">9 Jan 2026</time>
-          <a class="rice-certificate" href="/media/visionalign-gold.pdf" target="_blank" rel="noreferrer" data-waveform-actions data-certificate-preview="/media/vision-study/nrct-certificate.webp"
-            aria-labelledby="rice-vision-nrct-title rice-vision-nrct-certificate">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-3M7 8h10M7 11h3m0 6v4l2-1.5 2 1.5v-4"/><circle cx="12" cy="15" r="2.5"/></svg>
-            <span id="rice-vision-nrct-certificate" class="rice-certificate-label">View certificate</span>
-          </a>
+          <time datetime="2026-01-09" data-reveal-speed="slow" data-waveform-text data-reveal-subtitle="follow-up">9 Jan 2026</time>
+          <button type="button" class="rice-certificate" data-waveform-actions data-event-gallery="nrct" aria-controls="rice-event-gallery"
+            aria-labelledby="rice-events-nrct-title rice-events-nrct-certificate">
+            <span class="rice-event-action-label" aria-hidden="true">View media</span><span class="rice-event-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </span>
+            <span id="rice-events-nrct-certificate" class="rice-certificate-label">View event media</span>
+          </button>
         </div>
         <div class="rice-event-description" data-localized-group>
           <div class="rice-event-summary">
-            <h3 id="rice-vision-nrct-title" data-reveal-subtitle="follow-up">Thailand I-New Gen Award 2026</h3>
+            <h3 id="rice-events-nrct-title" data-reveal-subtitle="follow-up">Thailand I-New Gen Award 2026</h3>
             <p class="rice-event-result" data-reveal-subtitle="follow-up">Gold medal</p>
           </div>
         </div>
       </div>
     </li></ol>
-          <div class="vision-photos rice-image-group"><figure class="case-figure" data-reveal>
-    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/fine-presentation.webp" alt="The VisionAlign team presenting the app at UTCC" width="1200" height="800" loading="lazy" decoding="async"></div></div>
-    <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign presentation at FINE 2025</span></figcaption>
-  </figure><figure class="case-figure" data-reveal>
-    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/taiwan-ceremony.webp" alt="The VisionAlign team with their award at Taiwan Innotech Expo" width="1113" height="880" loading="lazy" decoding="async"></div></div>
-    <figcaption data-scroll-waveform><span data-waveform-text>Taiwan Innotech Expo awards ceremony</span></figcaption>
-  </figure></div>
+      <div class="rice-evidence" id="rice-event-gallery" aria-labelledby="rice-event-gallery-title">
+        <div class="rice-gallery-header">
+          <h3 id="rice-event-gallery-title" tabindex="-1" aria-live="polite">
+            <span data-gallery-title="rice-gallery-all">Project photos</span>
+            <span data-gallery-title="rice-gallery-cedt" hidden>CEDT Innovation Summit 2025 Hackathon</span><span data-gallery-title="rice-gallery-change" hidden>CHANGE Innovation Awards 2025</span><span data-gallery-title="rice-gallery-iid" hidden>12th Indonesia Inventors Day</span><span data-gallery-title="rice-gallery-taiwan" hidden>Taiwan Innotech Expo 2025</span><span data-gallery-title="rice-gallery-fine" hidden>Future Invention of Next Gen Entrepreneur (FINE 2025)</span><span data-gallery-title="rice-gallery-nrct" hidden>Thailand I-New Gen Award 2026</span>
+          </h3>
+          <button type="button" data-event-gallery-reset hidden>Project photos</button>
         </div>
-        <dialog class="rice-certificate-preview" aria-labelledby="rice-certificate-preview-title">
-          <div class="rice-preview-header">
-            <h3 id="rice-certificate-preview-title">Certificate preview</h3>
-            <form method="dialog"><button type="submit" autofocus>Close</button></form>
-          </div>
-          <div class="rice-preview-body"></div>
-          <a class="rice-preview-original" target="_blank" rel="noreferrer">Open original certificate</a>
-        </dialog>
-      </section>
-      <section class="rice-section vision-materials" aria-labelledby="vision-materials">
-        <div data-scroll-waveform><h2 id="vision-materials">Project materials</h2></div>
-        <div class="vision-materials-layout">
-          <div>
-            <div data-scroll-waveform><h3>VisionAlign brochure</h3></div>
-            <div class="rice-brochure-display" data-image-reveal-group>
-    <button class="rice-brochure-flip rice-image" type="button" aria-labelledby="rice-brochure-action">
+        <div id="rice-gallery-all" data-project-tabs>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-all-tab-0" role="tab" aria-label="VisionAlign · project poster" aria-controls="rice-gallery-all-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/visionalign-poster.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-1" role="tab" aria-label="VisionAlign brochure" aria-controls="rice-gallery-all-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/brochure-1.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-2" role="tab" aria-label="Patient app and clinician portal overview" aria-controls="rice-gallery-all-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/app-overview-slide.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-all-tab-3" role="tab" aria-label="Clinician dashboard and messaging" aria-controls="rice-gallery-all-item-3" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/clinician-workflow-slide-hd.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-all-item-0" role="tabpanel" aria-labelledby="rice-gallery-all-tab-0">
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image" data-larger-hover><div class="portrait-plane"><img src="/media/vision-study/poster-hd.webp" alt="VisionAlign project poster showing the mobile application and clinician platform" width="2200" height="3111" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign · project poster</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-1" role="tabpanel" aria-labelledby="rice-gallery-all-tab-1" hidden>
+        <div class="rice-brochure-display" data-image-reveal-group>
+    <button class="rice-brochure-flip rice-image" type="button" aria-labelledby="rice-gallery-all-brochure-action">
       <span class="portrait-plane">
         <span class="rice-brochure-sheet">
           
@@ -212,18 +262,217 @@
             </span>
         </span>
       </span>
-      <span id="rice-brochure-action" class="rice-brochure-action">
-        <span>Show reverse side</span><span hidden>Show front side</span>
+      <span id="rice-gallery-all-brochure-action" class="rice-brochure-action">
+        <span>Click to show reverse side</span><span hidden>Click to show front side</span>
       </span>
     </button>
   </div>
-          </div>
-          <figure class="case-figure" data-reveal>
-    <div class="rice-image"><div class="portrait-plane"><img src="/media/visionalign-poster.webp" alt="VisionAlign project poster showing the mobile application and clinician platform" width="1058" height="1500" loading="lazy" decoding="async"></div></div>
+      </div><div id="rice-gallery-all-item-2" role="tabpanel" aria-labelledby="rice-gallery-all-tab-2" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/app-overview-slide.webp" alt="Presentation slide comparing the patient app and clinician portal" width="1600" height="900" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Patient app and clinician portal overview</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-all-item-3" role="tabpanel" aria-labelledby="rice-gallery-all-tab-3" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/clinician-workflow-slide-hd.webp" alt="Presentation slide showing the clinician dashboard and patient notes" width="1600" height="900" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Clinician dashboard and messaging</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div>
+        <div id="rice-gallery-cedt" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-cedt-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-cedt-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/vision-study/cedt-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-cedt-tab-1" role="tab" aria-label="CEDT Medical Track award announcement" aria-controls="rice-gallery-cedt-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/cedt-award.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-cedt-tab-2" role="tab" aria-label="VisionAlign pitch at CEDT" aria-controls="rice-gallery-cedt-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/cedt-presentation.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-cedt-item-0" role="tabpanel" aria-labelledby="rice-gallery-cedt-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/vision-study/cedt-certificate.webp" alt="CEDT Innovation Summit 2025 Hackathon" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption data-scroll-waveform><span data-waveform-text>Certificate</span></figcaption>
+        </figure>
+      </div><div id="rice-gallery-cedt-item-1" role="tabpanel" aria-labelledby="rice-gallery-cedt-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/cedt-award.webp" alt="Medical Track consolation prize announcement with the VisionAlign team" width="1120" height="1400" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>CEDT Medical Track award announcement</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-cedt-item-2" role="tabpanel" aria-labelledby="rice-gallery-cedt-tab-2" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/cedt-presentation.webp" alt="The team presenting the VisionAlign business model on stage" width="1018" height="662" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign pitch at CEDT</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-change" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-change-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-change-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/vision-study/change-certificate.jpeg" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-change-tab-1" role="tab" aria-label="CEIN Standard certificate" aria-controls="rice-gallery-change-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/cein-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-change-item-0" role="tabpanel" aria-labelledby="rice-gallery-change-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/vision-study/change-certificate.jpeg" alt="CHANGE Innovation Awards 2025" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption data-scroll-waveform><span data-waveform-text>Certificate</span></figcaption>
+        </figure>
+      </div><div id="rice-gallery-change-item-1" role="tabpanel" aria-labelledby="rice-gallery-change-tab-1" hidden>
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/vision-study/cein-certificate.webp" alt="CHANGE Innovation Awards 2025" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption data-scroll-waveform><span data-waveform-text>CEIN Standard certificate</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-iid" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden data-single-item>
+      <button type="button" id="rice-gallery-iid-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-iid-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/vision-study/iid-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-iid-item-0" role="tabpanel" aria-labelledby="rice-gallery-iid-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/vision-study/iid-certificate.webp" alt="12th Indonesia Inventors Day" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption data-scroll-waveform><span data-waveform-text>Certificate</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-taiwan" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-taiwan-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-taiwan-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/vision-study/taiwan-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-taiwan-tab-1" role="tab" aria-label="Taiwan Innotech Expo bronze medal" aria-controls="rice-gallery-taiwan-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/taiwan-medal.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-taiwan-tab-2" role="tab" aria-label="VisionAlign demonstration at Taiwan Innotech Expo" aria-controls="rice-gallery-taiwan-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/taiwan-demo.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-taiwan-tab-3" role="tab" aria-label="VisionAlign booth at Taiwan Innotech Expo" aria-controls="rice-gallery-taiwan-item-3" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/taiwan-booth.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-taiwan-item-0" role="tabpanel" aria-labelledby="rice-gallery-taiwan-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/vision-study/taiwan-certificate.webp" alt="Taiwan Innotech Expo 2025" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption data-scroll-waveform><span data-waveform-text>Certificate</span></figcaption>
+        </figure>
+      </div><div id="rice-gallery-taiwan-item-1" role="tabpanel" aria-labelledby="rice-gallery-taiwan-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/taiwan-medal.webp" alt="The VisionAlign team holding the bronze medal and certificate" width="1400" height="934" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>Taiwan Innotech Expo bronze medal</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-taiwan-item-2" role="tabpanel" aria-labelledby="rice-gallery-taiwan-tab-2" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/taiwan-demo.webp" alt="The team demonstrating the app and clinician portal to visitors" width="1050" height="1400" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign demonstration at Taiwan Innotech Expo</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-taiwan-item-3" role="tabpanel" aria-labelledby="rice-gallery-taiwan-tab-3" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/taiwan-booth.webp" alt="The team at the exhibition booth with the app, portal, poster, and brochure" width="1050" height="1400" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign booth at Taiwan Innotech Expo</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-fine" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-fine-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-fine-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/vision-study/fine-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-fine-tab-1" role="tab" aria-label="VisionAlign presentation at FINE 2025" aria-controls="rice-gallery-fine-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/fine-presentation.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-fine-tab-2" role="tab" aria-label="FINE 2025 first runner-up award" aria-controls="rice-gallery-fine-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/fine-award.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-fine-item-0" role="tabpanel" aria-labelledby="rice-gallery-fine-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/vision-study/fine-certificate.webp" alt="Future Invention of Next Gen Entrepreneur (FINE 2025)" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption data-scroll-waveform><span data-waveform-text>Certificate</span></figcaption>
+        </figure>
+      </div><div id="rice-gallery-fine-item-1" role="tabpanel" aria-labelledby="rice-gallery-fine-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/fine-presentation.webp" alt="The VisionAlign team presenting the app at UTCC" width="1200" height="800" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign presentation at FINE 2025</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-fine-item-2" role="tabpanel" aria-labelledby="rice-gallery-fine-tab-2" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/fine-award.webp" alt="The VisionAlign team holding the first runner-up award at UTCC" width="1400" height="933" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>FINE 2025 first runner-up award</span></figcaption>
+  </figure>
+      </div>
+    </div>
+  </div><div id="rice-gallery-nrct" data-project-tabs hidden>
+    <div class="rice-gallery-picker" role="tablist" aria-label="Project photos" hidden>
+      <button type="button" id="rice-gallery-nrct-tab-0" role="tab" aria-label="Certificate" aria-controls="rice-gallery-nrct-item-0" aria-selected="true">
+        <img class="rice-gallery-thumb" src="/media/vision-study/nrct-certificate.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-nrct-tab-1" role="tab" aria-label="VisionAlign team at Thailand I-New Gen Award" aria-controls="rice-gallery-nrct-item-1" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/nrct-team.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-nrct-tab-2" role="tab" aria-label="VisionAlign brochure" aria-controls="rice-gallery-nrct-item-2" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/vision-study/brochure-1.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button><button type="button" id="rice-gallery-nrct-tab-3" role="tab" aria-label="VisionAlign · project poster" aria-controls="rice-gallery-nrct-item-3" aria-selected="false" tabindex="-1">
+        <img class="rice-gallery-thumb" src="/media/visionalign-poster.webp" alt="" width="64" height="44" loading="lazy" decoding="async">
+      </button>
+    </div>
+    <div class="rice-gallery-stage rice-image-group">
+      <div id="rice-gallery-nrct-item-0" role="tabpanel" aria-labelledby="rice-gallery-nrct-tab-0">
+        <figure>
+          <div class="rice-image"><div class="portrait-plane">
+            <img class="rice-certificate-image" src="/media/vision-study/nrct-certificate.webp" alt="Thailand I-New Gen Award 2026" loading="lazy" decoding="async">
+          </div></div>
+          <figcaption data-scroll-waveform><span data-waveform-text>Certificate</span></figcaption>
+        </figure>
+      </div><div id="rice-gallery-nrct-item-1" role="tabpanel" aria-labelledby="rice-gallery-nrct-tab-1" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image"><div class="portrait-plane"><img src="/media/vision-study/nrct-team.webp" alt="Three VisionAlign team members in front of their exhibition poster" width="1400" height="1050" loading="lazy" decoding="async"></div></div>
+    <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign team at Thailand I-New Gen Award</span></figcaption>
+  </figure>
+      </div><div id="rice-gallery-nrct-item-2" role="tabpanel" aria-labelledby="rice-gallery-nrct-tab-2" hidden>
+        <div class="rice-brochure-display" data-image-reveal-group>
+    <button class="rice-brochure-flip rice-image" type="button" aria-labelledby="rice-gallery-nrct-brochure-action">
+      <span class="portrait-plane">
+        <span class="rice-brochure-sheet">
+          
+            <span class="rice-brochure-face image-reveal-frame">
+              <img src="/media/vision-study/brochure-1.webp" width="1500" height="1061" alt="VisionAlign brochure · Overview and telehealth" loading="lazy" decoding="async">
+            </span>
+            <span class="rice-brochure-face image-reveal-frame" aria-hidden="true">
+              <img src="/media/vision-study/brochure-2.webp" width="1500" height="1061" alt="VisionAlign brochure · App features" loading="lazy" decoding="async">
+            </span>
+        </span>
+      </span>
+      <span id="rice-gallery-nrct-brochure-action" class="rice-brochure-action">
+        <span>Click to show reverse side</span><span hidden>Click to show front side</span>
+      </span>
+    </button>
+  </div>
+      </div><div id="rice-gallery-nrct-item-3" role="tabpanel" aria-labelledby="rice-gallery-nrct-tab-3" hidden>
+        <figure class="case-figure" data-reveal>
+    <div class="rice-image" data-larger-hover><div class="portrait-plane"><img src="/media/vision-study/poster-hd.webp" alt="VisionAlign project poster showing the mobile application and clinician platform" width="2200" height="3111" loading="lazy" decoding="async"></div></div>
     <figcaption data-scroll-waveform><span data-waveform-text>VisionAlign · project poster</span></figcaption>
   </figure>
-        </div>
-      </section>
+      </div>
+    </div>
+  </div>
+      </div>
+    </div>
+  </section>
       <nav class="rice-footer" data-scroll-waveform aria-label="Related pages">
         <a href="/journey/#chapter-4"><span data-waveform-text>Related timeline entry</span> <span data-waveform-actions aria-hidden="true">→</span></a>
       </nav>

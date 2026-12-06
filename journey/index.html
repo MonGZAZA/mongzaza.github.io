@@ -1,12 +1,16 @@
 <!doctype html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light dark"><meta name="description" content="Hi, I’m Kirati. I study computer engineering at Chulalongkorn University. I work on computer vision projects, including an eye-tracking app and a project that uses photos to estimate how much moisture is in rice."><title>Journey | Kirati Pothidang</title><style>@view-transition{navigation:auto}html{background:#fcfcfa}html[data-theme="dark"]{background:#000;color-scheme:dark}html[data-theme="dark"] body,html[data-theme="dark"] .site-header{background:#000;color:#e6edf3}</style><script>try { var theme = localStorage.getItem("cv-theme"); document.documentElement.dataset.theme = theme === "dark" || theme === "light" ? theme : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } catch {}</script><script>
+  const root = document.documentElement;
+  root.setAttribute('data-media-startup', '');
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const root = document.documentElement;
     root.setAttribute('data-body-reveal-startup', '');
-    setTimeout(() => root.removeAttribute('data-body-reveal-startup'), 1800);
   }
-</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">  <script type="module" crossorigin src="/assets/index-C7FPUXHw.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Bb-AxyPp.css">
+  setTimeout(() => {
+    root.removeAttribute('data-media-startup');
+    root.removeAttribute('data-body-reveal-startup');
+  }, 1200);
+</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">  <script type="module" crossorigin src="/assets/index-DTzoDOye.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-oaSwB3Cl.css">
 <meta property="og:title" content="Kirati Pothidang — Computer Engineering &amp; Research"><meta property="og:description" content="Hi, I’m Kirati. I study computer engineering at Chulalongkorn University. I work on computer vision projects, including an eye-tracking app and a project that uses photos to estimate how much moisture is in rice."></head>
 <body><div class="scroll-progress" aria-hidden="true"></div><a class="skip-link" href="#main">Skip to content</a><header class="site-header">
   <div class="container header-inner">
@@ -36,4 +40,562 @@
       </button>
     </div>
   </div>
-</header><main id="main"><section id="journey" class="container section"><div id="journey-root"><div class="journey-layout"><aside><div data-sequence data-intro-reveal><div><p class="eyebrow">THE JOURNEY SO FAR</p><h1 class="section-page-title">A few chapters<br>along the way.</h1></div><p class="journey-intro" data-reveal-subtitle>School, research, and the places<br>they’ve taken me.</p></div><p class="sticky-year" data-active-year aria-hidden="true">2023</p><nav class="year-jumps" aria-label="Jump to a year"><a data-jump-year="2023" href="#chapter-1">2023</a><a data-jump-year="2024" href="#chapter-2">2024</a><a data-jump-year="2025" href="#chapter-5">2025</a><a data-jump-year="2026" href="#chapter-7">2026</a></nav></aside><ol class="timeline"><li id="chapter-1" class="timeline-item" data-year="2023"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">May 2023 · Origin</p><h3>Princess Chulabhorn Science High School</h3><p class="organization">PCSHS Phetchaburi, Thailand</p></div><p class="chapter-summary">Entered the residential science high school program—building the foundation in mathematics, programming, and scientific research.</p><div class="chapter-resources"></div></div></li><li id="chapter-2" class="timeline-item" data-year="2024"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">Mar 2024 — Feb 2026 · Research</p><h3>Rice Paddy Moisture Prediction Model</h3><p class="organization">IEEE Publication · Non-Destructive AgriTech AI</p></div><p class="chapter-summary">Predicted rice moisture from image color features against lab oven-drying standards, authored an IEEE ISAI-NLP 2025 paper, and shipped a Flutter app.</p><div class="chapter-resources"><a class="chapter-project-link" href="/projects/rice-moisture-ieee/">View project: MoistureMate</a><details><summary>Photos &amp; documents</summary><div class="chapter-media" data-sequence><a href="/media/wyiia-presentation.webp" target="_blank" rel="noreferrer"><img src="/media/wyiia-presentation.webp" alt="MoistureMate research presentation at WYIIA 2025" loading="lazy"><span>MoistureMate · research presentation</span></a></div></details></div></div></li><li id="chapter-3" class="timeline-item" data-year="2024"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">2024 · International</p><h3>KOSEN Global Camp 2024</h3><p class="organization">National Institute of Technology, Ibaraki College, Japan</p></div><p class="chapter-summary">Represented PCSHS in Japan for international engineering &amp; sustainability workshops and research facility visits including JAMSTEC.</p><div class="chapter-resources"><details><summary>Photos &amp; documents</summary><div class="chapter-media" data-sequence><a href="/media/kosen-certificate.pdf" target="_blank" rel="noreferrer"><img src="/media/kosen-certificate.webp" alt="KOSEN Global Camp 2024 completion certificate issued to Kirati Pothidang" loading="lazy"><span>KOSEN Global Camp 2024 · certificate issued 22 March 2025</span></a></div></details></div></div></li><li id="chapter-4" class="timeline-item" data-year="2024"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">Dec 2024 — Jan 2026 · Flagship Build</p><h3>Strabismus Eye-Tracking &amp; Therapy Platform</h3><p class="organization">Patient Mobile App + Clinician Web Portal</p></div><p class="chapter-summary">Built an AI gaze-estimation Flutter app for strabismus screening and vision therapy, synced with a Firebase clinician monitoring portal.</p><div class="chapter-resources"><a class="chapter-project-link" href="/projects/strabismus-platform/">View project: VisionAlign</a></div></div></li><li id="chapter-5" class="timeline-item" data-year="2025"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">Mar — May 2025 · Internship</p><h3>Student Research Intern at NECTEC</h3><p class="organization">NECTEC · Image Processing and Understanding Lab</p></div><p class="chapter-summary">During my NECTEC internship, I tested ways to locate on-screen text and classify TV programs from broadcast frames.</p><div class="chapter-resources"><a class="chapter-project-link" href="/projects/nectec-tv-ai/">View project: TV Program Classification at NECTEC</a></div></div></li><li id="chapter-6" class="timeline-item" data-year="2025"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">2025 · Awards</p><h3>International &amp; National Competition Streak</h3><p class="organization">IYSA Indonesia · INNOPA · KMITL · Taiwan Innotech</p></div><p class="chapter-summary">Gold Medals across Indonesia, Thailand, and PCSHS Science Symposium, Winner at KMITL AI Mystery Box Hackathon, and Bronze at Taiwan Innotech Expo.</p><div class="chapter-resources"></div></div></li><li id="chapter-7" class="timeline-item" data-year="2026"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">Jan — Mar 2026 · Graduation</p><h3>I-New Gen Award 2026 &amp; High School Graduation</h3><p class="organization">NRCT Thailand · PCSHS Phetchaburi</p></div><p class="chapter-summary">Closed out high school with 2 Gold Medals at Thailand I-New Gen Award 2026 and graduated from PCSHS Phetchaburi with a 3.99 GPA.</p><div class="chapter-resources"><details><summary>Photos &amp; documents</summary><div class="chapter-media" data-sequence><a href="/media/visionalign-gold.pdf" target="_blank" rel="noreferrer"><img src="/media/visionalign-gold.webp" alt="NRCT gold medal certificate for VisionAlign" loading="lazy"><span>VisionAlign · Health and Medicine · I-New Gen 2026</span></a><a href="/media/moisturemate-gold.pdf" target="_blank" rel="noreferrer"><img src="/media/moisturemate-gold.webp" alt="NRCT gold medal certificate for MoistureMate" loading="lazy"><span>MoistureMate · Agriculture · I-New Gen 2026</span></a></div></details></div></div></li><li id="chapter-8" class="timeline-item" data-year="2026"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">Apr — May 2026 · Exchange</p><h3>ODOS Summer Camp — University of Surrey</h3><p class="organization">Surrey Business School · Royal Thai Gov &amp; British Council</p></div><p class="chapter-summary">Fully funded UK exchange studying entrepreneurship and global business, including visits to Google London HQ and an Amazon Fulfillment Center.</p><div class="chapter-resources"><details><summary>Photos &amp; documents</summary><div class="chapter-media" data-sequence><a href="/media/odos-certificate.pdf" target="_blank" rel="noreferrer"><img src="/media/odos-certificate.webp" alt="ODOS Summer Camp completion certificate for the University of Surrey" loading="lazy"><span>University of Surrey · certificate issued 27 June 2026</span></a></div></details></div></div></li><li id="chapter-9" class="timeline-item" data-year="2026"><div class="timeline-entry" data-sequence><div class="chapter-heading"><p class="project-meta">Aug 2026 — 2030 · Next Chapter</p><h3>B.Eng. Computer Engineering &amp; Digital Technology</h3><p class="organization">Chulalongkorn University, Bangkok</p></div><p class="chapter-summary">Starting the next chapter at Chulalongkorn University—scaling computer vision, multimodal AI, and full-stack engineering.</p><div class="chapter-resources"></div></div></li></ol></div></div></section></main><footer class="container footer" id="footer-root"><span>© 2026 Kirati Pothidang</span></footer></body></html>
+</header><main id="main"><section id="journey" class="container section"><div id="journey-root"><div class="journey-introduction" data-intro-reveal>
+   <h1 class="section-page-title">Journey</h1>
+   <p data-reveal-subtitle>School, research, and the projects that took me from Phetchaburi to Chulalongkorn.</p>
+  </div>
+  <div class="journey-layout">
+   <aside class="journey-index">
+    <nav class="year-jumps" aria-label="Jump to a year">
+     <a data-jump-year="2023" href="#chapter-1">2023</a><a data-jump-year="2024" href="#chapter-2">2024</a><a data-jump-year="2025" href="#chapter-6">2025</a><a data-jump-year="2026" href="#competition-6-1">2026</a>
+    </nav>
+    <p class="sticky-year" data-active-year aria-hidden="true">2023</p>
+   </aside>
+   <ol class="timeline"><li id="chapter-1" class="timeline-item journey-year-start" data-year="2023">
+     <p class="journey-year-marker" aria-hidden="true">2023</p>
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-1-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">May 2023 · School</p>
+       <h3 id="chapter-1-title">Starting at PCSHS Phetchaburi</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">Princess Chulabhorn Science High School Phetchaburi</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I entered the residential science program in May 2023. Studying mathematics and programming there gave me the foundation to start doing research projects of my own.</p>
+      
+      
+      </div>
+      <div class="journey-entry-photos"><figure class="journey-emblem">
+       <img src="/media/pcshs-phetchaburi-emblem.webp" alt="Emblem of Princess Chulabhorn Science High School Phetchaburi" width="158" height="240" loading="lazy" decoding="async">
+       <figcaption>PCSHS Phetchaburi emblem</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-2" class="timeline-item journey-year-start" data-year="2024">
+     <p class="journey-year-marker" aria-hidden="true">2024</p>
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-2-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">Mar 2024 — Feb 2026 · Research</p>
+       <h3 id="chapter-2-title">MoistureMate</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">Rice-moisture research and Flutter app</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I tested whether the color of rice paddy in a photo could predict moisture measured by oven drying. That work became an iSAI-NLP 2025 paper and a Flutter app that uses image segmentation to isolate the rice.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The key comparison was between features measured from a photo and the moisture measured in the lab. I used the oven-dried samples as the reference for checking what the model got right.</p>
+      <div class="chapter-resources">
+       <a class="chapter-project-link" href="/projects/rice-moisture-ieee/"><span data-waveform-text>View project: MoistureMate</span><span class="chapter-link-arrow" aria-hidden="true">→</span></a>
+       <details>
+        <summary><span data-waveform-text>Photos &amp; documents</span></summary>
+        <div class="chapter-media" data-sequence><a href="/media/wyiia-presentation.webp" target="_blank" rel="noreferrer">
+         <img src="/media/wyiia-presentation.webp" alt="MoistureMate research presentation at WYIIA 2025" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>MoistureMate · research presentation</span></span>
+        </a></div>
+       </details>
+      </div>
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-sample-096.webp" alt="A sample image of rice paddy used in the moisture project" width="435" height="365" loading="lazy" decoding="async">
+       <figcaption>Rice paddy sample</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="ysc-2025" class="timeline-item" data-year="2024">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="ysc-2025-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">26 Sep 2024 · Competitions</p>
+       <h3 id="ysc-2025-title">Young Scientist Competition (YSC 2025)</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">MoistureMate passed the Western Region proposal review.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The proposal laid out how we would compare color features from rice photos with moisture measured by oven drying.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-events/previews/ysc-certificate.webp" alt="Certificate from the YSC Western Region proposal round" width="1250" height="867" loading="lazy" decoding="async">
+       <figcaption>YSC regional certificate</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-3" class="timeline-item" data-year="2024">
+     
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-3-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">2024 · Engineering camp</p>
+       <h3 id="chapter-3-title">KOSEN Global Camp</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">National Institute of Technology, Ibaraki College, Japan</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I represented my school at engineering and sustainability workshops in Ibaraki and visited the Japan Agency for Marine-Earth Science and Technology (JAMSTEC).</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The camp gave me a chance to work through engineering activities with students from other countries. The visit to JAMSTEC also showed me what research looked like outside a school lab.</p>
+      <div class="chapter-resources">
+       
+       <details>
+        <summary><span data-waveform-text>Photos &amp; documents</span></summary>
+        <div class="chapter-media" data-sequence><a href="/media/kosen-certificate.pdf" target="_blank" rel="noreferrer">
+         <img src="/media/kosen-certificate.webp" alt="KOSEN Global Camp 2024 completion certificate issued to Kirati Pothidang" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>KOSEN Global Camp 2024 · certificate issued 22 March 2025</span></span>
+        </a></div>
+       </details>
+      </div>
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/journey-kosen-group.webp" alt="Participants and staff at KOSEN Global Camp" width="1200" height="606" loading="lazy" decoding="async">
+       <figcaption>KOSEN Global Camp group photo</figcaption>
+      </figure><figure>
+       <img src="/media/journey-kosen-workshop.webp" alt="Students collaborating at a workshop table" width="1200" height="945" loading="lazy" decoding="async">
+       <figcaption>KOSEN workshop</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-4" class="timeline-item" data-year="2024">
+     
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-4-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">Dec 2024 — Jan 2026 · App development</p>
+       <h3 id="chapter-4-title">VisionAlign</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">Eye tracking and clinician follow-up</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I worked on an app that tracks gaze during eye exercises and a Firebase-backed portal where clinicians can review attempts, follow progress, and send notes.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The two sides of the project had to work together. The app recorded each exercise attempt, and the portal let clinicians check the session history and follow up between visits.</p>
+      <div class="chapter-resources">
+       <a class="chapter-project-link" href="/projects/strabismus-platform/"><span data-waveform-text>View project: VisionAlign</span><span class="chapter-link-arrow" aria-hidden="true">→</span></a>
+       
+      </div>
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/vision-study/taiwan-booth.webp" alt="The VisionAlign team with their app and clinician portal at Taiwan Innotech Expo" width="1050" height="1400" loading="lazy" decoding="async">
+       <figcaption>VisionAlign exhibition booth</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-6" class="timeline-item journey-year-start" data-year="2025">
+     <p class="journey-year-marker" aria-hidden="true">2025</p>
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-6-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">26 Jan 2025 · Competitions</p>
+       <h3 id="chapter-6-title">The 14th BGU–PCSHS Phetchaburi Projects Fair</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">MoistureMate placed first runner-up in the mathematics oral presentation.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">In the oral presentation, we walked through the model from the measurements it used to the way we checked its predictions against lab results.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-events/bgu-award-photo.webp" alt="The team holding their BGU–PCSHS project fair certificates" width="1280" height="858" loading="lazy" decoding="async">
+       <figcaption>BGU–PCSHS Projects Fair awards</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-5" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-5-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">Mar — May 2025 · Internship</p>
+       <h3 id="chapter-5-title">Research internship at NECTEC</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">Image Processing and Understanding Lab</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I compared ways to find on-screen text in TV frames and classify the programs. I evaluated OCR tools against labeled frames and explored how text and image models performed on the same task.</p>
+      
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/journey-nectec-team.webp" alt="Interns and staff standing in front of the NECTEC sign" width="1200" height="676" loading="lazy" decoding="async">
+       <figcaption>NECTEC internship group photo</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-1" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-1-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">11 May 2025 · Competitions</p>
+       <h3 id="competition-5-1-title">CEDT Innovation Summit 2025 Hackathon</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">VisionAlign received a consolation prize in the Medical Track.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">Our pitch covered how a patient could practice eye exercises at home and how a clinician could use the session history to follow up.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/vision-study/cedt-presentation.webp" alt="The VisionAlign team presenting on stage at the CEDT hackathon" width="1018" height="662" loading="lazy" decoding="async">
+       <figcaption>CEDT Medical Track pitch</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-2" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-2-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">2 Aug 2025 · Competitions</p>
+       <h3 id="competition-5-2-title">Mathematical Modeling Challenge 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">Our community reforestation model received an honorable mention.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">We compared planting mixes across four slope bands to see which combinations could capture the most carbon over 20 years.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/mmc-certificate.webp" alt="Honorable mention certificate from Mahidol Wittayanusorn School for MMC 2025" width="1400" height="990" loading="lazy" decoding="async">
+       <figcaption>MMC 2025 honorable mention certificate</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-3" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-3-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">8 Aug 2025 · Competitions</p>
+       <h3 id="competition-5-3-title">The Artificial Intelligence Innovation Project Competition</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">MoistureMate received an honorable mention at Gold Medal Level.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">We showed how the app goes from a photo to a moisture estimate and how we checked that estimate against oven-drying measurements.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-events/nsru-presentation.webp" alt="Three students presenting on stage at NSRU" width="976" height="713" loading="lazy" decoding="async">
+       <figcaption>Nakhon Sawan Rajabhat University presentation</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-4" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-4-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">15 Aug 2025 · Competitions</p>
+       <h3 id="competition-5-4-title">CHANGE Innovation Awards 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">VisionAlign received silver in the qualifying round and CEIN Standard certification.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The project brought camera-based gaze tracking together with guided exercises and a portal for reviewing progress.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/vision-study/cein-certificate.webp" alt="CEIN Standard certificate for VisionAlign" width="1250" height="884" loading="lazy" decoding="async">
+       <figcaption>CEIN Standard certificate</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="kmitl-future-innovator" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="kmitl-future-innovator-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">21–22 Aug 2025 · Competitions</p>
+       <h3 id="kmitl-future-innovator-title">KMITL Future Innovator 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">Our team placed third runner-up in the agricultural innovation pitch for upper-secondary and vocational students.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">We pitched a way to use cellulose from leftover sugarcane bagasse to make PLA filament for 3D printing. The idea gave an agricultural by-product a specific use.</p>
+      <div class="chapter-resources">
+       
+       <details>
+        <summary><span data-waveform-text>Photos &amp; documents</span></summary>
+        <div class="chapter-media" data-sequence><a href="/media/journey-kmitl-future-pitch.webp" target="_blank" rel="noreferrer">
+         <img src="/media/journey-kmitl-future-pitch.webp" alt="The team presenting on stage at KMITL Future Innovator" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>Agricultural innovation pitch</span></span>
+        </a><a href="/media/journey-kmitl-future-group.webp" target="_blank" rel="noreferrer">
+         <img src="/media/journey-kmitl-future-group.webp" alt="Group photo of participants and organizers with their award boards" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>Future Innovator group photo</span></span>
+        </a><a href="/media/journey-kmitl-future-certificate.webp" target="_blank" rel="noreferrer">
+         <img src="/media/journey-kmitl-future-certificate.webp" alt="Certificate for third runner-up in the agricultural innovation pitch" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>KMITL third runner-up certificate</span></span>
+        </a></div>
+       </details>
+      </div>
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/journey-kmitl-future-award.webp" alt="Three students receiving their award on stage at KMITL Future Innovator" width="1280" height="691" loading="lazy" decoding="async">
+       <figcaption>KMITL Future Innovator awards</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-5" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-5-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">27 Aug 2025 · Competitions</p>
+       <h3 id="competition-5-5-title">Silpakorn University Science Week</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">MoistureMate placed third in applied mathematics.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">We presented MoistureMate as an applied mathematics project, with the regression model linking image color to the measured moisture values.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-events/silpakorn-award-photo.webp" alt="The team holding their certificate folders at Silpakorn University" width="1280" height="853" loading="lazy" decoding="async">
+       <figcaption>Silpakorn University Science Week awards</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-6" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-6-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">11–14 Sep 2025 · Competitions</p>
+       <h3 id="competition-5-6-title">12th Indonesia Inventors Day</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">VisionAlign earned gold.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">VisionAlign combined a mobile app for eye exercises with a clinician portal that made the exercise history available for follow-up.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/vision-study/iid-certificate.webp" alt="Gold medal certificate for VisionAlign at Indonesia Inventors Day" width="886" height="1250" loading="lazy" decoding="async">
+       <figcaption>Indonesia Inventors Day gold certificate</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-7" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-7-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">1 Oct 2025 · Competitions</p>
+       <h3 id="competition-5-7-title">The 5th PCSHS Science Symposium 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">MoistureMate earned gold and second runner-up.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The presentation connected the lab measurements to the app, from taking a photo of the rice to estimating its moisture.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-events/rice-symposium-award.webp" alt="The award presentation at the PCSHS Science Symposium" width="1200" height="800" loading="lazy" decoding="async">
+       <figcaption>PCSHS Science Symposium awards ceremony</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-8" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-8-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">7–10 Oct 2025 · Competitions</p>
+       <h3 id="competition-5-8-title">World Youth Invention &amp; Innovation Award 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">MoistureMate earned gold in Technology.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">In the online presentation, we walked through the data collection and demonstrated how the app turns a rice photo into a moisture reading.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/wyiia-presentation.webp" alt="Online WYIIA presentation showing the MoistureMate introduction slide" width="1500" height="690" loading="lazy" decoding="async">
+       <figcaption>MoistureMate presentation at WYIIA</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-9" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-9-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">18 Oct 2025 · Competitions</p>
+       <h3 id="competition-5-9-title">Taiwan Innotech Expo 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">VisionAlign earned bronze.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">At the booth, visitors could see the phone app and clinician dashboard side by side. That made it easier to show where the exercise data went after each attempt.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/vision-study/taiwan-medal.webp" alt="The VisionAlign team holding the bronze medal and certificate" width="1400" height="934" loading="lazy" decoding="async">
+       <figcaption>Taiwan Innotech Expo medal photo</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-10" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-10-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">12 Nov 2025 · Competitions</p>
+       <h3 id="competition-5-10-title">Future Invention of Next Gen Entrepreneur (FINE 2025)</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">VisionAlign placed first runner-up.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">This pitch focused on how VisionAlign could fit into care outside the clinic, with exercises at home and a portal for follow-up.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/vision-study/fine-award.webp" alt="The VisionAlign team holding the first runner-up prize at FINE" width="1400" height="933" loading="lazy" decoding="async">
+       <figcaption>FINE 2025 first runner-up award</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-11" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-11-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">12–14 Nov 2025 · Competitions</p>
+       <h3 id="competition-5-11-title">iSAI-NLP 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I presented the MoistureMate research at the conference.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The paper describes how we extracted color features from rice photos and compared the model’s estimates with measurements from oven-dried samples.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-events/previews/isai-nlp-certificate.webp" alt="Certificate from the iSAI-NLP conference" width="1250" height="884" loading="lazy" decoding="async">
+       <figcaption>iSAI-NLP presentation certificate</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="kmitl-mystery-box" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="kmitl-mystery-box-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">29 Nov 2025 · Competitions</p>
+       <h3 id="kmitl-mystery-box-title">AI Mystery Box Hackathon</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I won the AI Mystery Box Hackathon at KMITL.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">What stands out to me about the mystery-box format is having to agree on what to build before every detail is clear. A small idea the whole team can test and explain is a good place to start.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/journey-kmitl-mystery-box.webp" alt="The winning team holding the AI Mystery Box Hackathon award at KMITL" width="940" height="922" loading="lazy" decoding="async">
+       <figcaption>AI Mystery Box Hackathon winners</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-5-12" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-5-12-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">16–20 Dec 2025 · Competitions</p>
+       <h3 id="competition-5-12-title">Thailand–Japan Student Science Fair 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I participated with the rice-moisture project.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">At the poster session, I explained the setup for photographing rice samples and how we used their measured moisture to evaluate the model.</p>
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/rice-events/tjs-poster-session.webp" alt="Kirati discussing the research beside the project poster" width="1200" height="800" loading="lazy" decoding="async">
+       <figcaption>Thailand–Japan Student Science Fair poster session</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="samsung-solve-for-tomorrow" class="timeline-item" data-year="2025">
+     
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="samsung-solve-for-tomorrow-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">2025 · Competitions</p>
+       <h3 id="samsung-solve-for-tomorrow-title">Samsung Solve for Tomorrow 2025</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">BioForm placed in the Top 20.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">We built BioForm around food scraps from our school. Black soldier fly larvae processed the scraps, and sensors helped us monitor the bin. I also took part in workshops on design thinking and entrepreneurship.</p>
+      <div class="chapter-resources">
+       
+       <details>
+        <summary><span data-waveform-text>Photos &amp; documents</span></summary>
+        <div class="chapter-media" data-sequence><a href="/media/bioform-prototype.webp" target="_blank" rel="noreferrer">
+         <img src="/media/bioform-prototype.webp" alt="BioForm presentation slide showing the food-waste bin and sensors" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>BioForm prototype</span></span>
+        </a></div>
+       </details>
+      </div>
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/journey-samsung-bioform.webp" alt="BioForm team members discussing the project at the event" width="1244" height="714" loading="lazy" decoding="async">
+       <figcaption>Discussing BioForm at Samsung Solve for Tomorrow</figcaption>
+      </figure><figure>
+       <img src="/media/journey-samsung-workshop.webp" alt="The team in a workshop group discussion" width="1261" height="787" loading="lazy" decoding="async">
+       <figcaption>Samsung workshop discussion</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="competition-6-1" class="timeline-item journey-year-start" data-year="2026">
+     <p class="journey-year-marker" aria-hidden="true">2026</p>
+     <article class="timeline-entry journey-with-photos journey-competition" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="competition-6-1-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">9 Jan 2026 · Competitions</p>
+       <h3 id="competition-6-1-title">Thailand I-New Gen Award 2026</h3>
+       
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">VisionAlign earned gold in Health and Medicine, and MoistureMate earned gold in Agriculture.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The two projects used computer vision in different ways. VisionAlign tracked gaze during exercises, while MoistureMate used photos to estimate the moisture in rice.</p>
+      <div class="chapter-resources">
+       
+       <details>
+        <summary><span data-waveform-text>Photos &amp; documents</span></summary>
+        <div class="chapter-media" data-sequence><a href="/media/visionalign-gold.pdf" target="_blank" rel="noreferrer">
+         <img src="/media/visionalign-gold.webp" alt="NRCT gold medal certificate for VisionAlign" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>VisionAlign · Health and Medicine · I-New Gen 2026</span></span>
+        </a><a href="/media/moisturemate-gold.pdf" target="_blank" rel="noreferrer">
+         <img src="/media/moisturemate-gold.webp" alt="NRCT gold medal certificate for MoistureMate" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>MoistureMate · Agriculture · I-New Gen 2026</span></span>
+        </a></div>
+       </details>
+      </div>
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/vision-study/nrct-team.webp" alt="The VisionAlign team at their exhibition booth" width="1400" height="1050" loading="lazy" decoding="async">
+       <figcaption>VisionAlign team at Thailand I-New Gen Award</figcaption>
+      </figure><figure>
+       <img src="/media/rice-events/nrct-medal-team.webp" alt="The MoistureMate team holding their medal and certificates" width="900" height="1200" loading="lazy" decoding="async">
+       <figcaption>MoistureMate team at Thailand I-New Gen Award</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-7" class="timeline-item" data-year="2026">
+     
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-7-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">Mar 2026 · Graduation</p>
+       <h3 id="chapter-7-title">Graduation</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">Princess Chulabhorn Science High School Phetchaburi</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I graduated from PCSHS Phetchaburi with a GPAX of 3.99 / 4.00.</p>
+      
+      
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/journey-graduation.webp" alt="Kirati receiving a framed certificate on stage at PCSHS Phetchaburi" width="1200" height="800" loading="lazy" decoding="async">
+       <figcaption>PCSHS graduation ceremony</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-8" class="timeline-item" data-year="2026">
+     
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-8-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">Apr — May 2026 · Exchange</p>
+       <h3 id="chapter-8-title">ODOS Summer Camp at Surrey</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">Surrey Business School, University of Surrey</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I studied entrepreneurship and global business on a fully funded exchange in the UK. The program included visits to Google in London and an Amazon fulfilment centre.</p>
+      <p class="chapter-detail" data-reveal-subtitle="follow-up">The visits put the business classes in context. At Surrey, I could connect what we covered about entrepreneurship to how organizations work in practice.</p>
+      <div class="chapter-resources">
+       
+       <details>
+        <summary><span data-waveform-text>Photos &amp; documents</span></summary>
+        <div class="chapter-media" data-sequence><a href="/media/odos-certificate.pdf" target="_blank" rel="noreferrer">
+         <img src="/media/odos-certificate.webp" alt="ODOS Summer Camp completion certificate for the University of Surrey" loading="lazy" decoding="async">
+         <span data-scroll-waveform><span data-waveform-text>University of Surrey · certificate issued 27 June 2026</span></span>
+        </a></div>
+       </details>
+      </div>
+      </div>
+      <div class="journey-entry-photos"><figure>
+       <img src="/media/journey-odos-ceremony.webp" alt="Participants holding completion certificates at the Surrey closing ceremony" width="1200" height="675" loading="lazy" decoding="async">
+       <figcaption>ODOS closing ceremony</figcaption>
+      </figure><figure>
+       <img src="/media/journey-odos-group.webp" alt="ODOS participants and staff gathered outdoors" width="1200" height="675" loading="lazy" decoding="async">
+       <figcaption>ODOS group photo at Surrey</figcaption>
+      </figure></div>
+     </article>
+    </li><li id="chapter-9" class="timeline-item" data-year="2026">
+     
+     <article class="timeline-entry journey-with-photos" data-scroll-waveform data-reveal-speed="fast" aria-labelledby="chapter-9-title">
+      <div class="journey-entry-copy">
+      <div class="chapter-heading">
+       <p class="project-meta" data-reveal-subtitle="follow-up">Aug 2026 — 2030 · University</p>
+       <h3 id="chapter-9-title">Computer engineering at Chulalongkorn</h3>
+       <p class="organization" data-reveal-subtitle="follow-up">B.Eng. Computer Engineering &amp; Digital Technology</p>
+      </div>
+      <p class="chapter-summary" data-reveal-subtitle="follow-up">I started the CEDT program in August 2026. I’m continuing to work on computer vision and learning how to turn research prototypes into applications.</p>
+      
+      
+      </div>
+      <div class="journey-entry-photos"><figure class="journey-emblem">
+       <img src="/media/chulalongkorn-emblem.webp" alt="Emblem of Chulalongkorn University" width="158" height="240" loading="lazy" decoding="async">
+       <figcaption>Chulalongkorn University emblem</figcaption>
+      </figure></div>
+     </article>
+    </li></ol>
+  </div></div></section></main><footer class="container footer" id="footer-root"><span>© 2026 Kirati Pothidang</span></footer></body></html>
