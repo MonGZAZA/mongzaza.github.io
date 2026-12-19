@@ -9,8 +9,8 @@
     root.removeAttribute('data-media-startup');
     root.removeAttribute('data-body-reveal-startup');
   }, 1200);
-</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">  <script type="module" crossorigin src="/assets/index-4gPKXuRt.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BQszzD8q.css">
+</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">  <script type="module" crossorigin src="/assets/index-C2aIpYpg.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Wk2o69Vx.css">
 <meta property="og:title" content="VisionAlign"><meta property="og:description" content="A strabismus screening and interactive vision therapy app with gaze estimation and a Firebase clinician portal."><meta property="og:image" content="https://mongzaza.github.io/social-preview-k.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="K mark for Kirati Pothidang’s portfolio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://mongzaza.github.io/social-preview-k.jpg"></head>
 <body><div class="scroll-progress" aria-hidden="true"></div><a class="skip-link" href="#main">Skip to content</a><header class="site-header">
   <div class="container header-inner">
@@ -47,7 +47,7 @@
         <span data-waveform-text>All projects</span>
       </a>
       <header class="rice-heading vision-heading">
-        <div class="vision-header" data-intro-reveal>
+        <div class="vision-header" data-intro-reveal data-intro-media-gate>
           <h1>VisionAlign</h1>
           <p data-reveal-subtitle="follow-up">Eye-tracking exercises on the phone, with a web portal for clinicians to review progress.</p>
           <div class="rice-citation" data-waveform-rule>
@@ -59,7 +59,7 @@
             </div>
           </div>
         </div>
-        <div class="vision-showcase rice-image-group" data-image-reveal-group>
+        <div class="vision-showcase rice-image-group" data-image-reveal-group data-reveal-after-title>
         <figure class="vision-patient">
           <div class="rice-image"><div class="portrait-plane rice-phone"><div class="image-reveal-frame">
     <img src="/media/vision-study/patient-home.webp" alt="VisionAlign patient home screen with exercises, statistics, and calibration" width="312" height="681" loading="eager" decoding="async">
@@ -74,11 +74,18 @@
         </figure>
         </div>
       </header>
-      <section class="rice-section project-problem" aria-labelledby="vision-problem">
-        <div data-scroll-waveform><h2 id="vision-problem">What happens between visits?</h2></div>
-        <div data-scroll-waveform>
-          <p data-reveal-subtitle="follow-up">A clinician can watch how a patient follows a target during an appointment. Once the patient starts practising at home, the clinician has less to go on. We built VisionAlign to guide those exercises and give clinicians a record of each attempt to review.</p>
+      <section class="rice-section vision-problem" aria-labelledby="vision-problem">
+        <div class="vision-problem-copy" data-scroll-waveform>
+          <h2 id="vision-problem">What a home session can tell a clinician</h2>
+          <p data-reveal-subtitle="follow-up">Checking off a home exercise tells a clinician it was done. It gives them little idea of how closely the patient followed the target or whether that changed over several sessions.</p>
+          <p data-reveal-subtitle="follow-up">We built VisionAlign to record each attempt, show how accurately the patient followed the target, and give the clinician a way to review the history and send feedback before the next visit.</p>
         </div>
+        <figure class="vision-exercise-demo">
+          <video controls playsinline preload="none" width="1920" height="1080"
+            aria-label="VisionAlign home exercise demonstration" poster="/media/vision-study/therapy-exercises-preview.webp"
+            src="/media/vision-study/therapy-exercises.mp4"></video>
+          <figcaption data-scroll-waveform><span data-waveform-text>Prototype exercises · Demo footage</span></figcaption>
+        </figure>
       </section>
       <section class="rice-section" aria-labelledby="vision-workflow">
         <div data-scroll-waveform><h2 id="vision-workflow">From a session to follow-up</h2></div>
@@ -88,7 +95,7 @@
             <dl class="vision-steps">
               <div data-scroll-waveform><dt data-waveform-text>Calibrate</dt><dd data-waveform-text data-reveal-subtitle="follow-up">A nine-point EyeDID calibration maps gaze coordinates to the screen before an exercise.</dd></div><div data-scroll-waveform><dt data-waveform-text>Practice</dt><dd data-waveform-text data-reveal-subtitle="follow-up">Patients follow moving or jumping targets in pencil push-ups, smooth pursuit, and saccade drills. The app records gaze accuracy and keeps a local attempt history.</dd></div><div data-scroll-waveform><dt data-waveform-text>Review</dt><dd data-waveform-text data-reveal-subtitle="follow-up">Firestore syncs exercise history to the React portal. Clinicians can check daily goals and accuracy trends, review individual attempts, and send notes back to the app.</dd></div>
             </dl>
-            <div data-scroll-waveform><p class="rice-result-note" data-reveal-subtitle="follow-up">We also built a front-camera screening prototype based on the Hirschberg test. It was designed to explore screening with a phone camera.</p></div>
+            <div data-scroll-waveform><p class="rice-result-note" data-reveal-subtitle="follow-up">There is also a separate front-camera screening prototype based on the Hirschberg test.</p></div>
           </div>
           <figure class="vision-progress">
             <div class="rice-image"><div class="portrait-plane rice-phone"><div class="image-reveal-frame">
